@@ -47,18 +47,18 @@ run on your own.
 
 | # | Notebook | Topics | Status |
 |---|---|---|---|
-| 01 | [Intro and text basics](notebooks/01_intro_and_text_basics.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/01_intro_and_text_basics.ipynb) | what NLP is, corpora, documents, tokens, the NLP pipeline, a first look at the data | ✅ |
-| 02 | [Text preprocessing](notebooks/02_text_preprocessing.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/02_text_preprocessing.ipynb) | tokenization, lowercasing, stopwords, stemming vs lemmatization, regex cleaning, a reusable `preprocess()` | ✅ |
-| 03 | [One-hot and Bag-of-Words](notebooks/03_one_hot_and_bag_of_words.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/03_one_hot_and_bag_of_words.ipynb) | one-hot encoding, vocabulary, `CountVectorizer`, sparsity, limitations | ✅ |
-| 04 | [Term weighting: TF and TF-IDF](notebooks/04_tf_and_tfidf.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/04_tf_and_tfidf.ipynb) | raw counts → TF → IDF → TF-IDF, by hand and checked against scikit-learn | ✅ |
-| 05 | [N-grams and language intuition](notebooks/05_ngrams.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/05_ngrams.ipynb) | bigrams/trigrams, collocations (PMI), sparsity trade-off, a simple bigram language model | ✅ |
-| 06 | [Document similarity](notebooks/06_document_similarity.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/06_document_similarity.ipynb) | Euclidean vs Jaccard vs cosine, nearest-document search, precision@10, similarity heatmaps | ✅ |
-| 07 | [Dimensionality reduction and topics](notebooks/07_topic_models_lsa_lda.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/07_topic_models_lsa_lda.ipynb) | LSA (truncated SVD on TF-IDF), LDA topic models, topics vs real categories | ✅ |
-| 08 | [Distributional semantics and word2vec](notebooks/08_word2vec.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/08_word2vec.ipynb) | CBOW vs skip-gram, training word2vec offline with gensim, neighbours, analogies, PCA/t-SNE | ✅ |
-| 09 | [GloVe and pretrained embeddings](notebooks/09_glove_and_pretrained.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/09_glove_and_pretrained.ipynb) | co-occurrence matrices, GloVe from scratch in NumPy, PPMI + SVD, pretrained vectors and coverage | ✅ |
-| 10 | [Text classification with classic ML](notebooks/10_text_classification_classic_ml.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/10_text_classification_classic_ml.ipynb) | Naive Bayes, Logistic Regression and Linear SVM on BoW / TF-IDF / n-grams / averaged word2vec, confusion matrix, most informative words | ✅ |
-| 11 | [Evaluation and pitfalls](notebooks/11_evaluation_and_pitfalls.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/11_evaluation_and_pitfalls.ipynb) | accuracy paradox, precision/recall/F1, macro vs micro, PR curves and thresholds, class imbalance, cross-validation, data leakage, duplicates | ✅ |
-| 12 | [Mini project and recap](notebooks/12_mini_project_and_recap.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/12_mini_project_and_recap.ipynb) | an end-to-end SMS spam filter (word + char TF-IDF pipeline, CV model selection, one-shot test, error analysis, saved model) + a recap of the whole course | ✅ |
+| 01 | [Intro and text basics](notebooks/01_intro_and_text_basics.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/01_intro_and_text_basics.ipynb) | what NLP is, corpora, documents, tokens, the NLP pipeline, a first look at the data | done |
+| 02 | [Text preprocessing](notebooks/02_text_preprocessing.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/02_text_preprocessing.ipynb) | tokenization, lowercasing, stopwords, stemming vs lemmatization, regex cleaning, a reusable `preprocess()` | done |
+| 03 | [One-hot and Bag-of-Words](notebooks/03_one_hot_and_bag_of_words.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/03_one_hot_and_bag_of_words.ipynb) | one-hot encoding, vocabulary, `CountVectorizer`, sparsity, limitations | done |
+| 04 | [Term weighting: TF and TF-IDF](notebooks/04_tf_and_tfidf.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/04_tf_and_tfidf.ipynb) | raw counts → TF → IDF → TF-IDF, by hand and checked against scikit-learn | done |
+| 05 | [N-grams and language intuition](notebooks/05_ngrams.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/05_ngrams.ipynb) | bigrams/trigrams, collocations (PMI), sparsity trade-off, a simple bigram language model | done |
+| 06 | [Document similarity](notebooks/06_document_similarity.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/06_document_similarity.ipynb) | Euclidean vs Jaccard vs cosine, nearest-document search, precision@10, similarity heatmaps | done |
+| 07 | [Dimensionality reduction and topics](notebooks/07_topic_models_lsa_lda.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/07_topic_models_lsa_lda.ipynb) | LSA (truncated SVD on TF-IDF), LDA topic models, topics vs real categories | done |
+| 08 | [Distributional semantics and word2vec](notebooks/08_word2vec.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/08_word2vec.ipynb) | CBOW vs skip-gram, training word2vec offline with gensim, neighbours, analogies, PCA/t-SNE | done |
+| 09 | [GloVe and pretrained embeddings](notebooks/09_glove_and_pretrained.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/09_glove_and_pretrained.ipynb) | co-occurrence matrices, GloVe from scratch in NumPy, PPMI + SVD, pretrained vectors and coverage | done |
+| 10 | [Text classification with classic ML](notebooks/10_text_classification_classic_ml.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/10_text_classification_classic_ml.ipynb) | Naive Bayes, Logistic Regression and Linear SVM on BoW / TF-IDF / n-grams / averaged word2vec, confusion matrix, most informative words | done |
+| 11 | [Evaluation and pitfalls](notebooks/11_evaluation_and_pitfalls.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/11_evaluation_and_pitfalls.ipynb) | accuracy paradox, precision/recall/F1, macro vs micro, PR curves and thresholds, class imbalance, cross-validation, data leakage, duplicates | done |
+| 12 | [Mini project and recap](notebooks/12_mini_project_and_recap.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/practical-nlp-course/blob/main/notebooks/12_mini_project_and_recap.ipynb) | an end-to-end SMS spam filter (word + char TF-IDF pipeline, CV model selection, one-shot test, error analysis, saved model) + a recap of the whole course | done |
 
 Each notebook has learning objectives, explanations in markdown, executed code with real
 outputs, and exercises with collapsible solutions.
@@ -89,9 +89,9 @@ Every figure is plotted by the notebooks from the real data (see [`docs/`](docs/
 All data is cached in [`data/`](data/) so the notebooks run offline. See
 [`data/README.md`](data/README.md) for sources, counts and attribution.
 
-- **20 Newsgroups** (4 categories: baseball, space, computer graphics, politics) — 3,729 posts
-- **SMS Spam Collection** — 5,574 text messages
-- **NLTK resources** — tokenizer, English stopwords, WordNet
+- **20 Newsgroups** (4 categories: baseball, space, computer graphics, politics), 3,729 posts
+- **SMS Spam Collection**, 5,574 text messages
+- **NLTK resources**, tokenizer, English stopwords, WordNet
 
 ## How to run
 
@@ -123,13 +123,13 @@ and 3.11 with `NLP_OFFLINE=1`, so the outputs you see are reproducible from the 
 
 ### Related repositories
 
-- [attention-explained](https://github.com/hentablihamza/attention-explained) — the attention mechanism and transformers, step by step (the natural next course)
-- [practical-cheminformatics-course](https://github.com/hentablihamza/practical-cheminformatics-course) — hands-on cheminformatics with RDKit
-- [fingerprint-similarity-guide](https://github.com/hentablihamza/fingerprint-similarity-guide) — which molecular fingerprint and similarity metric to use, backed by benchmarks
-- [chembl-easy](https://github.com/hentablihamza/chembl-easy) — getting bioactivity data out of ChEMBL
-- [docking-made-easy](https://github.com/hentablihamza/docking-made-easy) — molecular docking, step by step
-- [schrodinger-hpc](https://github.com/hentablihamza/schrodinger-hpc) — running Schrödinger on an HPC cluster with SLURM
-- [gnn-for-molecules](https://github.com/hentablihamza/gnn-for-molecules) — graph neural networks for molecules
+- [attention-explained](https://github.com/hentablihamza/attention-explained), the attention mechanism and transformers, step by step (the natural next course)
+- [practical-cheminformatics-course](https://github.com/hentablihamza/practical-cheminformatics-course), hands-on cheminformatics with RDKit
+- [fingerprint-similarity-guide](https://github.com/hentablihamza/fingerprint-similarity-guide), which molecular fingerprint and similarity metric to use, backed by benchmarks
+- [chembl-easy](https://github.com/hentablihamza/chembl-easy), getting bioactivity data out of ChEMBL
+- [docking-made-easy](https://github.com/hentablihamza/docking-made-easy), molecular docking, step by step
+- [schrodinger-hpc](https://github.com/hentablihamza/schrodinger-hpc), running Schrödinger on an HPC cluster with SLURM
+- [gnn-for-molecules](https://github.com/hentablihamza/gnn-for-molecules), graph neural networks for molecules
 
 ## Citation
 
