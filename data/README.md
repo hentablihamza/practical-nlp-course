@@ -17,12 +17,12 @@ python data/refresh_data.py
 
 ## Attribution
 
-- **20 Newsgroups** — collected by Ken Lang; see Lang, K. (1995). *NewsWeeder: Learning to
+- **20 Newsgroups**, collected by Ken Lang; see Lang, K. (1995). *NewsWeeder: Learning to
   Filter Netnews*. ICML. Distributed at http://qwone.com/~jason/20Newsgroups/ (the same
   archive `sklearn.datasets.fetch_20newsgroups` uses).
-- **SMS Spam Collection** — Almeida, T.A., Gómez Hidalgo, J.M., Yamakami, A. (2011).
+- **SMS Spam Collection**, Almeida, T.A., Gómez Hidalgo, J.M., Yamakami, A. (2011).
   *Contributions to the Study of SMS Spam Filtering: New Collection and Results*. ACM DocEng'11.
   UCI Machine Learning Repository.
-- **NLTK data** — from the NLTK Data project (https://www.nltk.org/nltk_data/).
+- **NLTK data**, from the NLTK Data project (https://www.nltk.org/nltk_data/).
   `wordnet.zip` is Princeton WordNet 3.0 (Miller, 1995; Fellbaum, 1998), kept byte-for-byte
   as NLTK distributes it, including Princeton's own notice inside the archive.
